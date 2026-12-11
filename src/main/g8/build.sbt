@@ -8,8 +8,7 @@ ThisBuild / semanticdbEnabled := true
 ThisBuild / scalacOptions ++= Seq(
   "-unchecked", 
   "-deprecation", 
-  "-feature",
-  "-P:semanticdb:synthetics:on"
+  "-feature"
 )
 
 lazy val root = rootProject
